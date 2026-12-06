@@ -58,6 +58,12 @@ function Footer() {
                     Contact
                   </Link>
                 </li>
+                </li>
+                <li>
+                  <Link to="/github" className="transition hover:text-white">
+                    GitHub 
+                  </Link>
+                </li>
               </ul>
             </div>
 
