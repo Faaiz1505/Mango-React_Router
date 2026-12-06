@@ -73,7 +73,7 @@ function Github() {
             <div className="absolute -right-10 -top-20 h-52 w-52 rounded-full border-[25px] border-white/10" />
             <div className="absolute left-1/2 -bottom-28 h-52 w-52 rounded-full border-[25px] border-white/10" />
 
-            <span className="absolute bottom-4 left-6 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white backdrop-blur-sm">
+            <span className="absolute bottom-4 right-6 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white backdrop-blur-sm">
               GitHub Profile
             </span>
           </div>
