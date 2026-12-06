@@ -1,5 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import images from "../assets/images.png";
+
 
 function Home() {
   return (
@@ -54,7 +56,7 @@ function Home() {
 
               <div className="relative z-10">
                 <img
-                  src="./src/assets/images.png"
+                  src={images}
                   alt="Mango brand logo"
                   className="w-72 sm:w-76 lg:w-[380px] drop-shadow-2xl hover:scale-105 transition duration-500"
                 />
