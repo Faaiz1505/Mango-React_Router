@@ -1,6 +1,8 @@
 
 import React, { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import mango from "../../assets/Glossy 3D Mango Logo with Swoosh.png";
+
 
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,7 +26,7 @@ function Header() {
             className="flex shrink-0 items-center gap-2"
           >
             <img
-              src="./src/assets/Glossy 3D Mango Logo with Swoosh.png"
+              src={mango}
               alt="Mango logo"
               className="h-11 w-11 rounded-full bg-orange-100 object-contain p-1"
             />
