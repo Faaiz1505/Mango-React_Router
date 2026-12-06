@@ -58,7 +58,7 @@ function Header() {
           <div className="flex items-center gap-2 sm:gap-3">
 
             <Link
-              to="/contact"
+              to="/github"
               className="rounded-full bg-[#e87516] px-3 py-2 text-xs font-bold text-white shadow-md shadow-orange-500/20 transition hover:-translate-y-0.5 hover:bg-[#cf610d] sm:px-5 sm:text-sm"
             >
               Get in touch
