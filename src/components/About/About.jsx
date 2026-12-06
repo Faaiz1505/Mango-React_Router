@@ -1,5 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import images from "../../assets/images.png";
+
 
 function About() {
   return (
@@ -9,7 +11,7 @@ function About() {
         <div className="absolute -right-20 -top-16 w-[450px] h-[450px] bg-orange-300/30 rounded-full blur-3xl"></div>
 
         <img
-          src="./src/assets/images.png"
+          src={images}
           alt=""
           aria-hidden="true"
           className="absolute -right-20 top-1/2 -translate-y-1/2 w-[400px] sm:w-[550px] lg:w-[650px] opacity-20 lg:opacity-30 object-contain pointer-events-none"
