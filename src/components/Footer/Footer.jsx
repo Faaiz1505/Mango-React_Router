@@ -1,6 +1,8 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
+import mango from "../../assets/Glossy 3D Mango Logo with Swoosh.png";
+
 
 function Footer() {
   return (
@@ -14,7 +16,7 @@ function Footer() {
           <div className="max-w-sm">
             <Link to="/" className="inline-flex items-center gap-3">
               <img
-                src="./src/assets/Glossy 3D Mango Logo with Swoosh.png"
+                src={mango}
                 alt="Mango logo"
                 className="h-14 w-14 rounded-full bg-orange-100 object-contain p-1"
               />
